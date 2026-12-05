@@ -1,15 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="./">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Parasole: the sky keeps count</title>
 <meta name="description" content="Tap once when you put sunscreen on. Parasole reads the UV where you are and tells you when to reapply.">
+<link rel="canonical" href="https://joonsense.github.io/parasole/">
+<link rel="alternate" hreflang="en" href="https://joonsense.github.io/parasole/">
+<link rel="alternate" hreflang="ko" href="https://joonsense.github.io/parasole/ko/">
+<link rel="alternate" hreflang="ja" href="https://joonsense.github.io/parasole/ja/">
+<link rel="alternate" hreflang="es" href="https://joonsense.github.io/parasole/es/">
+<link rel="alternate" hreflang="x-default" href="https://joonsense.github.io/parasole/">
+<meta property="og:url" content="https://joonsense.github.io/parasole/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:site_name" content="Parasole">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"MobileApplication","name":"Parasole","description":"Tap once when you put sunscreen on. Parasole reads the UV where you are and tells you when to reapply.","url":"https://joonsense.github.io/parasole/","image":"https://joonsense.github.io/parasole/assets/og.jpg","screenshot":"https://joonsense.github.io/parasole/assets/shots/en/03_home_protected.jpg","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","inLanguage":["en","ko","ja","es"],"featureList":["Home screen widget","Lock screen countdown","Reapply reminders","Family timers","History","The right SPF for where you are.","Hour by hour, sunrise to sunset.","In the water, it counts faster."],"author":{"@type":"Organization","name":"Deblockx Labs"}},{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does Parasole show ads?","acceptedAnswer":{"@type":"Answer","text":"Yes. A small banner sits at the bottom of the UV and history tabs. The home timer has none. A one time Remove ads purchase in Settings turns them off, and you can restore it on a new phone."}},{"@type":"Question","name":"Why does it ask for my location?","acceptedAnswer":{"@type":"Answer","text":"To read the UV, sunrise and sunset where you are. Without it the timer uses safe fixed defaults."}},{"@type":"Question","name":"How does it pick the time?","acceptedAnswer":{"@type":"Answer","text":"Sunscreen is reapplied about every two hours, and sooner after swimming or sweating. Parasole starts from that and shortens it when the UV is strong."}},{"@type":"Question","name":"Which languages?","acceptedAnswer":{"@type":"Answer","text":"English, Korean, Japanese and Spanish. It follows your phone."}},{"@type":"Question","name":"Is this medical advice?","acceptedAnswer":{"@type":"Answer","text":"No. It follows public guidance from the WHO. Ask a doctor about your own skin."}},{"@type":"Question","name":"Does it work on Android?","acceptedAnswer":{"@type":"Answer","text":"Yes. Parasole is made for iPhone and Android, with a home screen widget on both."}}]}]</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QMXQXDRT6T"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IS","IE","IT","LV","LI","LT","LU","MT","NL","NO","PL","PT","RO","SK","SI","ES","SE","GB","CH"]});
+gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"granted"});
+gtag("js",new Date());gtag("config","G-QMXQXDRT6T");
+</script>
 <meta name="theme-color" content="#2C7FE6">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Parasole: the sky keeps count">
-<meta property="og:description" content="A sunscreen reapply timer that follows the UV where you are.">
-<meta property="og:image" content="assets/og.jpg">
+<meta property="og:description" content="Tap once when you put sunscreen on. Parasole reads the UV where you are and tells you when to reapply.">
+<meta property="og:image" content="https://joonsense.github.io/parasole/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon.svg">
@@ -77,6 +97,7 @@ h2{font-size:clamp(30px,4.2vw,46px);line-height:1.08;letter-spacing:-.03em;margi
 .steps h3{font-size:20px;margin:0 0 6px;letter-spacing:-.01em}
 .steps p{margin:0;color:var(--ink-2);font-size:15.5px}
 
+.steps.more{margin-top:36px}
 .feature{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .feature + .feature{margin-top:110px}
 .feature.flip .ftext{order:2}
@@ -154,7 +175,7 @@ footer a:hover{text-decoration:underline}
         </div>
         <p class="soon" id="soon" data-i18n="soon">Coming soon on iPhone and Android.</p>
       </div>
-      <div class="phone"><img data-shot="03_home_protected" src="assets/shots/en/03_home_protected.jpg" width="390" height="846" alt="" data-i18n-alt="altHome"></div>
+      <div class="phone"><img data-shot="03_home_protected" src="assets/shots/en/03_home_protected.jpg" width="390" height="846" alt="Parasole home screen: protected, 1 hour 22 minutes left, reapply at 1:05 PM" data-i18n-alt="altHome"></div>
     </div>
   </div>
 </header>
@@ -198,7 +219,7 @@ footer a:hover{text-decoration:underline}
             <li data-i18n="f1c" style="--dot:var(--gold)">How much to use, face and body</li>
           </ul>
         </div>
-        <div class="phone"><img data-shot="14_uv_amount" src="assets/shots/en/14_uv_amount.jpg" width="390" height="846" alt="" data-i18n-alt="altSpf" loading="lazy"></div>
+        <div class="phone"><img data-shot="14_uv_amount" src="assets/shots/en/14_uv_amount.jpg" width="390" height="846" alt="SPF advice: SPF 50 for today's peak UV, with how much to use" data-i18n-alt="altSpf" loading="lazy"></div>
       </div>
 
       <div class="feature flip">
@@ -211,7 +232,7 @@ footer a:hover{text-decoration:underline}
             <li data-i18n="f2b" style="--dot:var(--gold)">Your language, your clock, your units</li>
           </ul>
         </div>
-        <div class="phone"><img data-shot="05_uv" src="assets/shots/en/05_uv.jpg" width="390" height="846" alt="" data-i18n-alt="altUv" loading="lazy"></div>
+        <div class="phone"><img data-shot="05_uv" src="assets/shots/en/05_uv.jpg" width="390" height="846" alt="Hourly UV chart for today with sunrise and sunset" data-i18n-alt="altUv" loading="lazy"></div>
       </div>
 
       <div class="feature">
@@ -220,18 +241,59 @@ footer a:hover{text-decoration:underline}
           <h2 data-i18n="f3t">In the water, it counts faster.</h2>
           <p class="sub" data-i18n="f3p">Swimming and towels take sunscreen off sooner. Water mode keeps up.</p>
         </div>
-        <div class="phone"><img data-shot="08_home_water" src="assets/shots/en/08_home_water.jpg" width="390" height="846" alt="" data-i18n-alt="altWater" loading="lazy"></div>
+        <div class="phone"><img data-shot="08_home_water" src="assets/shots/en/08_home_water.jpg" width="390" height="846" alt="Home screen in water mode with a shorter timer" data-i18n-alt="altWater" loading="lazy"></div>
       </div>
+    </div>
+  </section>
+
+  <section id="more" style="padding-top:24px">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="moreEyebrow">Also in Parasole</p>
+      <h2 data-i18n="moreTitle">Small things that keep you covered.</h2>
+      <ul class="steps more">
+        <li>
+          <div class="ic" style="background:#FFF1E5"><svg viewBox="0 0 24 24" fill="none" stroke="#FF7A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="17" height="7" rx="2"/></svg></div>
+          <h3 data-i18n="m1t">Home screen widget</h3>
+          <p data-i18n="m1p">See the time left and the UV without opening the app.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#E8F3FE"><svg viewBox="0 0 24 24" fill="none" stroke="#2C7FE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10 5.5h4"/><path d="M9.5 15h5"/></svg></div>
+          <h3 data-i18n="m2t">Lock screen countdown</h3>
+          <p data-i18n="m2p">On iPhone, a Live Activity keeps the timer on the lock screen and the Dynamic Island.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#FFF6DD"><svg viewBox="0 0 24 24" fill="none" stroke="#E0A100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></div>
+          <h3 data-i18n="m3t">Reapply reminders</h3>
+          <p data-i18n="m3p">A notification when it is time again, even when the app is closed.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#FDECEF"><svg viewBox="0 0 24 24" fill="none" stroke="#E5487A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M14.5 15.2a4 4 0 0 1 6 3.8"/></svg></div>
+          <h3 data-i18n="m4t">Family timers</h3>
+          <p data-i18n="m4p">Add up to 5 people, like kids or a partner. Each gets their own timer and reminders.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#EEF0FF"><svg viewBox="0 0 24 24" fill="none" stroke="#5B5FD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="M8 14h3"/></svg></div>
+          <h3 data-i18n="m5t">History</h3>
+          <p data-i18n="m5p">See when you put sunscreen on and how the day went.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#E6F9FD"><svg viewBox="0 0 24 24" fill="none" stroke="#1BA6D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M12 9.5v4"/><circle cx="12" cy="16.5" r=".6" fill="#1BA6D1"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 0"/></svg></div>
+          <h3 data-i18n="m6t">Records on your phone</h3>
+          <p data-i18n="m6p">Your sunscreen records and skin type are saved on this phone.</p>
+        </li>
+      </ul>
     </div>
   </section>
 
   <section id="faq" style="padding-top:24px">
     <div class="wrap faq">
       <h2 data-i18n="faqTitle">Questions</h2>
+      <details><summary data-i18n="qAds">Does Parasole show ads?</summary><p data-i18n="aAds">Yes. A small banner sits at the bottom of the UV and history tabs. The home timer has none. A one time Remove ads purchase in Settings turns them off, and you can restore it on a new phone.</p></details>
       <details><summary data-i18n="q2">Why does it ask for my location?</summary><p data-i18n="a2">To read the UV, sunrise and sunset where you are. Without it the timer uses safe fixed defaults.</p></details>
       <details><summary data-i18n="q3">How does it pick the time?</summary><p data-i18n="a3">Sunscreen is reapplied about every two hours, and sooner after swimming or sweating. Parasole starts from that and shortens it when the UV is strong.</p></details>
       <details><summary data-i18n="q4">Which languages?</summary><p data-i18n="a4">English, Korean, Japanese and Spanish. It follows your phone.</p></details>
       <details><summary data-i18n="q5">Is this medical advice?</summary><p data-i18n="a5">No. It follows public guidance from the WHO. Ask a doctor about your own skin.</p></details>
+      <details><summary data-i18n="q6">Does it work on Android?</summary><p data-i18n="a6">Yes. Parasole is made for iPhone and Android, with a home screen widget on both.</p></details>
     </div>
   </section>
 
@@ -247,74 +309,28 @@ footer a:hover{text-decoration:underline}
 <footer>
   <div class="wrap">
     <span>© 2026 Parasole</span>
-    <span class="links"><a href="updates.html" data-i18n="updatesLink">Updates</a><a href="privacy.html" data-i18n="privacyLink">Privacy policy</a></span>
+    <span class="links"><a href="updates.html" data-i18n="updatesLink">Updates</a><a href="privacy.html#en" data-i18n="privacyLink">Privacy policy</a></span>
   </div>
 </footer>
 
 <script>
 (function(){
-  var T={
-  en:{title:"Parasole: the sky keeps count",langLabel:"Language",h1:"The sky keeps count.",lead:"Tap once when you put sunscreen on. Parasole reads the UV where you are and tells you when to reapply.",soonOn:"Coming soon on the",soonOnPlay:"Coming soon on",soon:"Coming soon on iPhone and Android.",
-    howEyebrow:"How it works",howTitle:"One tap in. One nudge out.",howSub:"No city to pick, no form to fill, no math to do.",s1t:"Tap once",s1p:"Put sunscreen on and tap the big button. That is all you do.",s2t:"It follows the sky",s2p:"Live UV, sun height and sunset set the timer for where you are.",s3t:"Swim and sweat",s3p:"One tap for water mode and the timer gets shorter.",
-    f1e:"SPF for today",f1t:"The right SPF for where you are.",f1p:"The advice follows today's peak UV, your skin and the ground around you.",f1a:"WHO UV bands decide the baseline",f1b:"Snow and water add the light they reflect",f1c:"How much to use, face and body",
-    f2e:"UV today",f2t:"Hour by hour, sunrise to sunset.",f2p:"See when the sun is strongest and plan the walk, the swim or the shade.",f2a:"Live forecast for your spot",f2b:"Your language, your clock, your units",
-    f3e:"Water mode",f3t:"In the water, it counts faster.",f3p:"Swimming and towels take sunscreen off sooner. Water mode keeps up.",
-    
-    faqTitle:"Questions",q2:"Why does it ask for my location?",a2:"To read the UV, sunrise and sunset where you are. Without it the timer uses safe fixed defaults.",q3:"How does it pick the time?",a3:"Sunscreen is reapplied about every two hours, and sooner after swimming or sweating. Parasole starts from that and shortens it when the UV is strong.",q4:"Which languages?",a4:"English, Korean, Japanese and Spanish. It follows your phone.",q5:"Is this medical advice?",a5:"No. It follows public guidance from the WHO. Ask a doctor about your own skin.",
-    ctaTitle:"Let the sky keep count.",updatesLink:"Updates",privacyLink:"Privacy policy",
-    altHome:"Parasole home screen: protected, 1 hour 22 minutes left, reapply at 1:05 PM",altSpf:"SPF advice: SPF 50 for today's peak UV, with how much to use",altUv:"Hourly UV chart for today with sunrise and sunset",altWater:"Home screen in water mode with a shorter timer",
-    desc:"Tap once when you put sunscreen on. Parasole reads the UV where you are and tells you when to reapply."},
-  ko:{title:"파라솔레: 하늘이 대신 세어 줘요",langLabel:"언어",h1:"하늘이 대신 세어 줘요.",lead:"선크림을 바르고 한 번만 누르세요. 지금 있는 곳의 자외선을 읽고 다시 바를 때를 알려 드려요.",soonOn:"곧 출시",soonOnPlay:"곧 출시",soon:"iPhone·Android 에 곧 출시해요.",
-    howEyebrow:"사용법",howTitle:"한 번 누르고, 한 번 알림.",howSub:"도시 고르기도, 입력도, 계산도 없어요.",s1t:"한 번 누르기",s1p:"선크림을 바르고 큰 버튼을 누르면 끝이에요.",s2t:"하늘을 따라가요",s2p:"실시간 자외선, 해의 높이, 일몰이 지금 있는 곳의 타이머를 정해요.",s3t:"물놀이와 땀",s3p:"물놀이 모드를 켜면 타이머가 짧아져요.",
-    f1e:"오늘의 SPF",f1t:"지금 있는 곳에 맞는 SPF.",f1p:"오늘 최고 자외선, 피부 타입, 주변 지면에 맞춰 권해요.",f1a:"WHO 자외선 단계로 기준을 정해요",f1b:"눈과 물이 반사하는 빛까지 더해요",f1c:"얼굴·전신에 바를 양까지",
-    f2e:"오늘의 자외선",f2t:"일출부터 일몰까지, 시간별로.",f2p:"해가 가장 강한 때를 보고 산책, 물놀이, 그늘을 계획하세요.",f2a:"지금 있는 곳의 실시간 예보",f2b:"내 언어, 내 시계, 내 단위로",
-    f3e:"물놀이 모드",f3t:"물속에서는 더 빨리 세요.",f3p:"수영과 수건은 선크림을 더 빨리 지워요. 물놀이 모드가 따라잡아요.",
-    
-    faqTitle:"자주 묻는 질문",q2:"위치는 왜 필요한가요?",a2:"지금 있는 곳의 자외선, 일출, 일몰을 읽기 위해서예요. 허용하지 않으면 안전한 기본값으로 타이머가 돌아가요.",q3:"시간은 어떻게 정하나요?",a3:"선크림은 보통 2시간마다, 물놀이나 땀을 흘린 뒤에는 더 일찍 다시 발라요. 파라솔레는 여기서 시작해 자외선이 강하면 더 줄여요.",q4:"어떤 언어를 지원하나요?",a4:"한국어, 영어, 일본어, 스페인어. 휴대폰 언어를 따라가요.",q5:"의학적 조언인가요?",a5:"아니요. WHO 의 공개 지침을 따라요. 내 피부는 의사와 상담하세요.",
-    ctaTitle:"이제 하늘에 맡기세요.",updatesLink:"업데이트",privacyLink:"개인정보 처리방침",
-    altHome:"파라솔레 홈 화면: 보호 중, 1시간 22분 남음, 오후 1:05에 다시 바르기",altSpf:"SPF 권장: 오늘 최고 자외선 기준 SPF 50과 바를 양",altUv:"일출과 일몰이 표시된 오늘의 시간별 자외선 그래프",altWater:"타이머가 짧아진 물놀이 모드 홈 화면",
-    desc:"선크림을 바르고 한 번만 누르세요. 지금 있는 곳의 자외선을 읽고 다시 바를 때를 알려 드려요."},
-  ja:{title:"パラソーレ: 数えるのは空",langLabel:"言語",h1:"数えるのは空。",lead:"日焼け止めを塗ったら、一度タップするだけ。今いる場所の紫外線を読んで、塗り直す時間を知らせます。",soonOn:"近日公開",soonOnPlay:"近日公開",soon:"iPhone・Android で近日公開。",
-    howEyebrow:"使い方",howTitle:"一度タップ、一度お知らせ。",howSub:"都市選びも、入力も、計算もいりません。",s1t:"一度タップ",s1p:"日焼け止めを塗って大きなボタンを押す。それだけです。",s2t:"空に合わせて",s2p:"リアルタイムの紫外線、太陽の高さ、日の入りがタイマーを決めます。",s3t:"水と汗",s3p:"ウォーターモードにするとタイマーが短くなります。",
-    f1e:"今日のSPF",f1t:"今いる場所に合ったSPF。",f1p:"今日のピーク紫外線、肌タイプ、周りの地面に合わせて提案します。",f1a:"WHOの紫外線区分で基準を決めます",f1b:"雪や水の照り返しも加えます",f1c:"顔と全身に塗る量まで",
-    f2e:"今日の紫外線",f2t:"日の出から日の入りまで、1時間ごとに。",f2p:"日差しが一番強い時間を見て、散歩や海、日陰の予定を立てられます。",f2a:"今いる場所のリアルタイム予報",f2b:"あなたの言語、時計、単位で",
-    f3e:"ウォーターモード",f3t:"水の中では、もっと早く数えます。",f3p:"泳ぎやタオルで日焼け止めは早く落ちます。ウォーターモードが追いつきます。",
-    
-    faqTitle:"よくある質問",q2:"なぜ位置情報が必要ですか？",a2:"今いる場所の紫外線、日の出、日の入りを読むためです。許可しない場合は安全な既定値でタイマーが動きます。",q3:"時間はどう決めますか？",a3:"日焼け止めはおよそ2時間ごと、泳いだり汗をかいた後はもっと早く塗り直します。パラソーレはそこから始めて、紫外線が強いと短くします。",q4:"対応言語は？",a4:"日本語、英語、韓国語、スペイン語。スマホの言語に合わせます。",q5:"医療アドバイスですか？",a5:"いいえ。WHOの公開ガイドラインに従っています。ご自身の肌については医師にご相談ください。",
-    ctaTitle:"数えるのは、空にまかせて。",updatesLink:"アップデート",privacyLink:"プライバシーポリシー",
-    altHome:"パラソーレのホーム画面：保護中、残り1時間22分、午後1:05に塗り直し",altSpf:"SPFの提案：今日のピーク紫外線でSPF 50と塗る量",altUv:"日の出と日の入り付きの今日の1時間ごとの紫外線グラフ",altWater:"タイマーが短くなったウォーターモードのホーム画面",
-    desc:"日焼け止めを塗ったら一度タップ。今いる場所の紫外線を読んで、塗り直す時間を知らせます。"},
-  es:{title:"Parasole: el cielo lleva la cuenta",langLabel:"Idioma",h1:"El cielo lleva la cuenta.",lead:"Toca una vez al ponerte protector solar. Parasole lee el UV donde estás y te avisa cuándo volver a aplicarlo.",soonOn:"Muy pronto en",soonOnPlay:"Muy pronto en",soon:"Muy pronto en iPhone y Android.",
-    howEyebrow:"Cómo funciona",howTitle:"Un toque y un aviso.",howSub:"Sin elegir ciudad, sin formularios, sin cálculos.",s1t:"Toca una vez",s1p:"Ponte protector y toca el botón grande. Eso es todo.",s2t:"Sigue al cielo",s2p:"El UV en directo, la altura del sol y el atardecer ajustan el temporizador.",s3t:"Agua y sudor",s3p:"Un toque para el modo agua y el temporizador se acorta.",
-    f1e:"SPF de hoy",f1t:"El SPF justo para donde estás.",f1p:"El consejo sigue el UV máximo de hoy, tu piel y el suelo a tu alrededor.",f1a:"Las bandas UV de la OMS marcan la base",f1b:"La nieve y el agua suman la luz que reflejan",f1c:"Cuánto usar, en cara y cuerpo",
-    f2e:"UV de hoy",f2t:"Hora a hora, del amanecer al atardecer.",f2p:"Mira cuándo pega más el sol y planea el paseo, el baño o la sombra.",f2a:"Previsión en directo para tu sitio",f2b:"Tu idioma, tu reloj, tus unidades",
-    f3e:"Modo agua",f3t:"En el agua, cuenta más rápido.",f3p:"Nadar y secarse con toalla quitan el protector antes. El modo agua se adapta.",
-    
-    faqTitle:"Preguntas",q2:"¿Por qué pide mi ubicación?",a2:"Para leer el UV, el amanecer y el atardecer donde estás. Sin ella, el temporizador usa valores fijos seguros.",q3:"¿Cómo elige la hora?",a3:"El protector se vuelve a aplicar cada dos horas, y antes tras nadar o sudar. Parasole parte de ahí y acorta el tiempo cuando el UV es fuerte.",q4:"¿Qué idiomas?",a4:"Español, inglés, coreano y japonés. Sigue el idioma de tu teléfono.",q5:"¿Es consejo médico?",a5:"No. Sigue las pautas públicas de la OMS. Consulta a un médico sobre tu piel.",
-    ctaTitle:"Deja que el cielo lleve la cuenta.",updatesLink:"Novedades",privacyLink:"Política de privacidad",
-    altHome:"Pantalla de inicio de Parasole: protegido, quedan 1 h 22 min, volver a aplicar a la 1:05 p. m.",altSpf:"Consejo de SPF: SPF 50 para el UV máximo de hoy, con la cantidad a usar",altUv:"Gráfico de UV por horas de hoy con amanecer y atardecer",altWater:"Pantalla de inicio en modo agua con un temporizador más corto",
-    desc:"Toca una vez al ponerte protector solar. Parasole lee el UV donde estás y te avisa cuándo volver a aplicarlo."}
-  };
-  var langs=["en","ko","ja","es"];
-  function pick(){
-    var q=new URLSearchParams(location.search).get("lang");
-    if(q&&langs.indexOf(q)>=0)return q;
-    try{var s=localStorage.getItem("sr_lang");if(s&&langs.indexOf(s)>=0)return s}catch(e){}
-    var nav=(navigator.languages||[navigator.language||"en"]);
-    for(var i=0;i<nav.length;i++){var c=(nav[i]||"").slice(0,2).toLowerCase();if(langs.indexOf(c)>=0)return c}
-    return "en";
+  // Each language has its own page (built by build.mjs): / en, /ko/, /ja/, /es/.
+  var langs=["en","ko","ja","es"],root=document.documentElement.getAttribute("data-root")||"./";
+  var page=document.documentElement.lang||"en";
+  function url(l){return root+(l==="en"?"":l+"/")}
+  function go(l){if(l!==page)location.replace(url(l)+location.hash)}
+  var q=new URLSearchParams(location.search).get("lang");
+  if(q&&langs.indexOf(q)>=0){try{localStorage.setItem("sr_lang",q)}catch(e){}go(q)}
+  else if(page==="en"){
+    // First visit to the English page: follow the phone's language once.
+    var saved=null;try{saved=localStorage.getItem("sr_lang")}catch(e){}
+    if(saved&&langs.indexOf(saved)>=0)go(saved);
+    else{var nav=(navigator.languages||[navigator.language||"en"]);
+      for(var i=0;i<nav.length;i++){var c=(nav[i]||"").slice(0,2).toLowerCase();if(langs.indexOf(c)>=0){go(c);break}}}
   }
-  function apply(l){
-    var t=T[l];document.documentElement.lang=l;document.title=t.title;
-    document.querySelector('meta[name="description"]').setAttribute("content",t.desc);
-    document.querySelectorAll("[data-i18n]").forEach(function(el){var k=el.getAttribute("data-i18n");if(t[k]!=null)el.textContent=t[k]});
-    document.querySelectorAll("[data-i18n-alt]").forEach(function(el){el.alt=t[el.getAttribute("data-i18n-alt")]||""});
-    document.querySelectorAll("img[data-shot]").forEach(function(el){el.src="assets/shots/"+l+"/"+el.getAttribute("data-shot")+".jpg"});
-    document.getElementById("lang").value=l;
-  }
-  var sel=document.getElementById("lang");
-  sel.addEventListener("change",function(){try{localStorage.setItem("sr_lang",sel.value)}catch(e){}apply(sel.value)});
-  apply(pick());
+  var sel=document.getElementById("lang");sel.value=page;
+  sel.addEventListener("change",function(){try{localStorage.setItem("sr_lang",sel.value)}catch(e){}go(sel.value)});
 
   // Sky for the visitor's local time: the same stops as the app (skyFor in lib/ui/theme.dart).
   var stops=[[-18,["#070B1E","#111735","#1A2147"]],[-8,["#141A45","#3A3F7A","#7A5C8E"]],[-2,["#2D3A7C","#9C6B9E","#F08A5D"]],[4,["#4E6FC4","#F2A07B","#FFC98B"]],[14,["#3E8EE8","#8CC4F5","#FFE2B8"]],[40,["#2C7FE6","#6DB8F7","#D9EEFF"]]];

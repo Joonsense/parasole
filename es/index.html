@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parasole: el cielo lleva la cuenta</title>
+<meta name="description" content="Toca una vez al ponerte protector solar. Parasole lee el UV donde estás y te avisa cuándo volver a aplicarlo.">
+<link rel="canonical" href="https://joonsense.github.io/parasole/es/">
+<link rel="alternate" hreflang="en" href="https://joonsense.github.io/parasole/">
+<link rel="alternate" hreflang="ko" href="https://joonsense.github.io/parasole/ko/">
+<link rel="alternate" hreflang="ja" href="https://joonsense.github.io/parasole/ja/">
+<link rel="alternate" hreflang="es" href="https://joonsense.github.io/parasole/es/">
+<link rel="alternate" hreflang="x-default" href="https://joonsense.github.io/parasole/">
+<meta property="og:url" content="https://joonsense.github.io/parasole/es/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:site_name" content="Parasole">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"MobileApplication","name":"Parasole","description":"Toca una vez al ponerte protector solar. Parasole lee el UV donde estás y te avisa cuándo volver a aplicarlo.","url":"https://joonsense.github.io/parasole/es/","image":"https://joonsense.github.io/parasole/assets/og.jpg","screenshot":"https://joonsense.github.io/parasole/assets/shots/es/03_home_protected.jpg","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","inLanguage":["en","ko","ja","es"],"featureList":["Widget de inicio","Cuenta atrás en la pantalla de bloqueo","Avisos para volver a aplicar","Temporizadores familiares","Historial","El SPF justo para donde estás.","Hora a hora, del amanecer al atardecer.","En el agua, cuenta más rápido."],"author":{"@type":"Organization","name":"Deblockx Labs"}},{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Parasole tiene anuncios?","acceptedAnswer":{"@type":"Answer","text":"Sí. Un pequeño banner aparece abajo en las pestañas de UV e historial. El temporizador de inicio no tiene. Una compra única de Quitar anuncios en Ajustes los elimina, y puedes restaurarla en un teléfono nuevo."}},{"@type":"Question","name":"¿Por qué pide mi ubicación?","acceptedAnswer":{"@type":"Answer","text":"Para leer el UV, el amanecer y el atardecer donde estás. Sin ella, el temporizador usa valores fijos seguros."}},{"@type":"Question","name":"¿Cómo elige la hora?","acceptedAnswer":{"@type":"Answer","text":"El protector se vuelve a aplicar cada dos horas, y antes tras nadar o sudar. Parasole parte de ahí y acorta el tiempo cuando el UV es fuerte."}},{"@type":"Question","name":"¿Qué idiomas?","acceptedAnswer":{"@type":"Answer","text":"Español, inglés, coreano y japonés. Sigue el idioma de tu teléfono."}},{"@type":"Question","name":"¿Es consejo médico?","acceptedAnswer":{"@type":"Answer","text":"No. Sigue las pautas públicas de la OMS. Consulta a un médico sobre tu piel."}},{"@type":"Question","name":"¿Funciona en Android?","acceptedAnswer":{"@type":"Answer","text":"Sí. Parasole está hecho para iPhone y Android, con widget de inicio en los dos."}}]}]</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QMXQXDRT6T"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IS","IE","IT","LV","LI","LT","LU","MT","NL","NO","PL","PT","RO","SK","SI","ES","SE","GB","CH"]});
+gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"granted"});
+gtag("js",new Date());gtag("config","G-QMXQXDRT6T");
+</script>
+<meta name="theme-color" content="#2C7FE6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Parasole: el cielo lleva la cuenta">
+<meta property="og:description" content="Toca una vez al ponerte protector solar. Parasole lee el UV donde estás y te avisa cuándo volver a aplicarlo.">
+<meta property="og:image" content="https://joonsense.github.io/parasole/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon.svg">
+<style>
+:root{
+  --sun:#FF7A1A;--sun-soft:#FFB36B;--gold:#FFD166;--water:#4CC9F0;--ok:#3DDC97;
+  --ink:#1B1F2E;--ink-2:#4A5068;--paper:#FBF7F0;--line:rgba(27,31,46,.1);
+  --sky0:#2C7FE6;--sky1:#6DB8F7;--sky2:#D9EEFF;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Pretendard","Apple SD Gothic Neo","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans KR","Noto Sans JP","Segoe UI",Roboto,system-ui,sans-serif;
+  --r:26px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+:lang(ko) body,:lang(ja) h1,:lang(ja) h2{word-break:keep-all}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* hero: the sky for the visitor's local time */
+.hero{position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(180deg,var(--sky0) 0%,var(--sky1) 58%,var(--sky2) 100%);
+  transition:background 1.2s ease-out;padding-bottom:64px}
+.hero::before{content:"";position:absolute;inset:0 0 auto;height:60%;background:linear-gradient(180deg,rgba(8,14,40,.22),rgba(8,14,40,0));pointer-events:none}
+.sunglow{position:absolute;width:520px;height:520px;border-radius:50%;left:var(--sx,70%);top:var(--sy,-120px);transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(255,226,160,.85) 0%,rgba(255,190,110,.35) 22%,rgba(255,170,90,0) 60%);pointer-events:none;transition:left 1.2s,top 1.2s,opacity 1.2s}
+.night .sunglow{background:radial-gradient(circle,rgba(200,210,255,.35) 0%,rgba(154,167,255,.12) 25%,rgba(154,167,255,0) 60%)}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:-.3px;text-decoration:none}
+.brand img{width:30px;height:30px}
+.lang{position:relative}
+.lang select{appearance:none;-webkit-appearance:none;font:600 14px var(--font);color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:8px 32px 8px 14px;cursor:pointer;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.lang select option{color:var(--ink)}
+.lang::after{content:"";position:absolute;right:13px;top:50%;width:7px;height:7px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-top:36px}
+h1{font-size:clamp(40px,6.4vw,72px);line-height:1.02;letter-spacing:-.035em;font-weight:750;margin:0 0 18px;text-wrap:balance;text-shadow:0 2px 24px rgba(10,30,80,.18)}
+.lead{font-size:clamp(17px,1.9vw,20px);font-weight:500;max-width:30ch;margin:0 0 30px;opacity:.95;text-shadow:0 1px 12px rgba(10,30,80,.25)}
+.stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:11px 18px 11px 15px;border-radius:14px;background:rgba(15,20,40,.78);color:#fff;text-decoration:none;
+  border:1px solid rgba(255,255,255,.18);min-height:52px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.badge svg{width:22px;height:22px;flex:none}
+.badge small{display:block;font-size:11px;opacity:.75;font-weight:600;letter-spacing:.02em;line-height:1.2}
+.badge b{display:block;font-size:16px;font-weight:650;line-height:1.2}
+.soon{font-size:13.5px;font-weight:650;margin-top:14px;text-shadow:0 1px 10px rgba(10,30,80,.45)}
+
+.phone{position:relative;width:min(330px,78vw);margin:0 auto;aspect-ratio:390/846;border-radius:52px;padding:11px;background:#10131f;
+  box-shadow:0 40px 80px -20px rgba(10,30,80,.55),0 0 0 1px rgba(255,255,255,.08) inset}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:42px;background:#3E8EE8}
+.phone::before{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:30%;height:26px;border-radius:20px;background:#10131f;z-index:2}
+.hero .phone{animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+/* sections */
+section{padding:96px 0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sun);margin:0 0 10px}
+h2{font-size:clamp(30px,4.2vw,46px);line-height:1.08;letter-spacing:-.03em;margin:0 0 14px;font-weight:720;text-wrap:balance}
+.sub{font-size:18px;color:var(--ink-2);max-width:38ch;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;padding:0;list-style:none;counter-reset:s}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 24px 28px;position:relative}
+.steps .ic{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;margin-bottom:18px}
+.steps .ic svg{width:26px;height:26px}
+.steps h3{font-size:20px;margin:0 0 6px;letter-spacing:-.01em}
+.steps p{margin:0;color:var(--ink-2);font-size:15.5px}
+
+.steps.more{margin-top:36px}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.feature + .feature{margin-top:110px}
+.feature.flip .ftext{order:2}
+.feature .phone{width:min(300px,74vw);box-shadow:0 30px 60px -24px rgba(27,31,46,.4)}
+.facts{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.facts li{display:flex;gap:12px;align-items:flex-start;font-size:16px;color:var(--ink)}
+.facts li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--dot,var(--sun));margin-top:9px}
+
+
+.faq{max-width:760px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-size:18px;font-weight:650;position:relative;letter-spacing:-.01em}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:2px;top:50%;width:20px;height:20px;margin-top:-10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%234A5068' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7.5l5 5 5-5'/%3E%3C/svg%3E") center/20px no-repeat;transition:transform .25s}
+details[open] summary::after{transform:rotate(180deg)}
+details p{margin:0 0 22px;color:var(--ink-2);font-size:16px;max-width:60ch}
+
+.cta{text-align:center;padding:0 0 96px}
+.cta .ring{width:72px;height:72px;margin:0 auto 22px}
+.cta .stores{justify-content:center;margin-top:26px}
+.cta .badge{background:var(--ink)}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--ink-2)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none;font-weight:600}
+footer .links{display:flex;gap:20px}
+footer a:hover{text-decoration:underline}
+
+@media (max-width:860px){
+  .hero-grid,.feature{grid-template-columns:1fr}
+  .hero-grid{text-align:left;gap:48px;padding-top:20px}
+  .feature{gap:36px}.feature.flip .ftext{order:0}
+  .feature + .feature{margin-top:80px}
+  .steps{grid-template-columns:1fr;gap:12px;margin-top:32px}
+  .steps li{display:grid;grid-template-columns:48px 1fr;column-gap:16px;padding:20px}
+  .steps .ic{grid-row:span 2;margin:0}
+  .steps h3{font-size:18px;margin:0 0 2px}
+  section{padding:72px 0}
+}
+@media (max-width:420px){
+  .badge{padding:9px 14px 9px 12px}.badge b{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="sunglow" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top"><img src="../assets/mark.svg" alt="" width="30" height="30">Parasole</a>
+      <label class="lang"><span class="sr" data-i18n="langLabel">Idioma</span>
+        <select id="lang">
+          <option value="en">English</option>
+          <option value="ko">한국어</option>
+          <option value="ja">日本語</option>
+          <option value="es">Español</option>
+        </select>
+      </label>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <h1 data-i18n="h1">El cielo lleva la cuenta.</h1>
+        <p class="lead" data-i18n="lead">Toca una vez al ponerte protector solar. Parasole lee el UV donde estás y te avisa cuándo volver a aplicarlo.</p>
+        <div class="stores">
+          <a class="badge" href="#get" aria-describedby="soon">
+            <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
+            <span><small data-i18n="soonOn">Muy pronto en</small><b>App Store</b></span>
+          </a>
+          <a class="badge" href="#get" aria-describedby="soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3DDC97" d="M3.6 2.3 13.4 12l-9.8 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1z"/><path fill="#4CC9F0" d="M16.7 8.7 13.4 12 3.6 2.3c.2-.1.5-.1.8 0l12.3 6.4z"/><path fill="#FF4D5E" d="M16.7 15.3 4.4 21.7c-.3.1-.6.1-.8 0l9.8-9.7 3.3 3.3z"/><path fill="#FFD166" d="m20.4 13.3-3.7 2L13.4 12l3.3-3.3 3.7 2c1 .5 1 2.1 0 2.6z"/></svg>
+            <span><small data-i18n="soonOnPlay">Muy pronto en</small><b>Google Play</b></span>
+          </a>
+        </div>
+        <p class="soon" id="soon" data-i18n="soon">Muy pronto en iPhone y Android.</p>
+      </div>
+      <div class="phone"><img data-shot="03_home_protected" src="../assets/shots/es/03_home_protected.jpg" width="390" height="846" alt="Pantalla de inicio de Parasole: protegido, quedan 1 h 22 min, volver a aplicar a la 1:05 p. m." data-i18n-alt="altHome"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="how">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="howEyebrow">Cómo funciona</p>
+      <h2 data-i18n="howTitle">Un toque y un aviso.</h2>
+      <p class="sub" data-i18n="howSub">Sin elegir ciudad, sin formularios, sin cálculos.</p>
+      <ol class="steps">
+        <li>
+          <div class="ic" style="background:#FFF1E5"><svg viewBox="0 0 24 24" fill="none" stroke="#FF7A1A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></div>
+          <h3 data-i18n="s1t">Toca una vez</h3>
+          <p data-i18n="s1p">Ponte protector y toca el botón grande. Eso es todo.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#E8F3FE"><svg viewBox="0 0 24 24" fill="none" stroke="#2C7FE6" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 18a9 9 0 0 1 18 0"/><path d="M3 18h18"/><circle cx="16.5" cy="11.2" r="1.6" fill="#2C7FE6"/></svg></div>
+          <h3 data-i18n="s2t">Sigue al cielo</h3>
+          <p data-i18n="s2p">El UV en directo, la altura del sol y el atardecer ajustan el temporizador.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#E6F9FD"><svg viewBox="0 0 24 24" fill="none" stroke="#1BA6D1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2.5 16c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 3-1.5M2.5 20c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 3-1.5"/><circle cx="15" cy="6" r="2"/><path d="m6 12 4-4 3 2.5"/></svg></div>
+          <h3 data-i18n="s3t">Agua y sudor</h3>
+          <p data-i18n="s3p">Un toque para el modo agua y el temporizador se acorta.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="features" style="padding-top:24px">
+    <div class="wrap">
+      <div class="feature">
+        <div class="ftext">
+          <p class="eyebrow" data-i18n="f1e">SPF de hoy</p>
+          <h2 data-i18n="f1t">El SPF justo para donde estás.</h2>
+          <p class="sub" data-i18n="f1p">El consejo sigue el UV máximo de hoy, tu piel y el suelo a tu alrededor.</p>
+          <ul class="facts">
+            <li data-i18n="f1a">Las bandas UV de la OMS marcan la base</li>
+            <li data-i18n="f1b" style="--dot:var(--water)">La nieve y el agua suman la luz que reflejan</li>
+            <li data-i18n="f1c" style="--dot:var(--gold)">Cuánto usar, en cara y cuerpo</li>
+          </ul>
+        </div>
+        <div class="phone"><img data-shot="14_uv_amount" src="../assets/shots/es/14_uv_amount.jpg" width="390" height="846" alt="Consejo de SPF: SPF 50 para el UV máximo de hoy, con la cantidad a usar" data-i18n-alt="altSpf" loading="lazy"></div>
+      </div>
+
+      <div class="feature flip">
+        <div class="ftext">
+          <p class="eyebrow" data-i18n="f2e">UV de hoy</p>
+          <h2 data-i18n="f2t">Hora a hora, del amanecer al atardecer.</h2>
+          <p class="sub" data-i18n="f2p">Mira cuándo pega más el sol y planea el paseo, el baño o la sombra.</p>
+          <ul class="facts">
+            <li data-i18n="f2a">Previsión en directo para tu sitio</li>
+            <li data-i18n="f2b" style="--dot:var(--gold)">Tu idioma, tu reloj, tus unidades</li>
+          </ul>
+        </div>
+        <div class="phone"><img data-shot="05_uv" src="../assets/shots/es/05_uv.jpg" width="390" height="846" alt="Gráfico de UV por horas de hoy con amanecer y atardecer" data-i18n-alt="altUv" loading="lazy"></div>
+      </div>
+
+      <div class="feature">
+        <div class="ftext">
+          <p class="eyebrow" data-i18n="f3e" style="color:#1BA6D1">Modo agua</p>
+          <h2 data-i18n="f3t">En el agua, cuenta más rápido.</h2>
+          <p class="sub" data-i18n="f3p">Nadar y secarse con toalla quitan el protector antes. El modo agua se adapta.</p>
+        </div>
+        <div class="phone"><img data-shot="08_home_water" src="../assets/shots/es/08_home_water.jpg" width="390" height="846" alt="Pantalla de inicio en modo agua con un temporizador más corto" data-i18n-alt="altWater" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="more" style="padding-top:24px">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="moreEyebrow">También en Parasole</p>
+      <h2 data-i18n="moreTitle">Pequeños detalles para no olvidarte.</h2>
+      <ul class="steps more">
+        <li>
+          <div class="ic" style="background:#FFF1E5"><svg viewBox="0 0 24 24" fill="none" stroke="#FF7A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="17" height="7" rx="2"/></svg></div>
+          <h3 data-i18n="m1t">Widget de inicio</h3>
+          <p data-i18n="m1p">Mira el tiempo que queda y el UV sin abrir la app.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#E8F3FE"><svg viewBox="0 0 24 24" fill="none" stroke="#2C7FE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10 5.5h4"/><path d="M9.5 15h5"/></svg></div>
+          <h3 data-i18n="m2t">Cuenta atrás en la pantalla de bloqueo</h3>
+          <p data-i18n="m2p">En iPhone, una Actividad en Vivo muestra el temporizador en la pantalla de bloqueo y en la Dynamic Island.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#FFF6DD"><svg viewBox="0 0 24 24" fill="none" stroke="#E0A100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></div>
+          <h3 data-i18n="m3t">Avisos para volver a aplicar</h3>
+          <p data-i18n="m3p">Una notificación cuando toca de nuevo, aunque la app esté cerrada.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#FDECEF"><svg viewBox="0 0 24 24" fill="none" stroke="#E5487A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M14.5 15.2a4 4 0 0 1 6 3.8"/></svg></div>
+          <h3 data-i18n="m4t">Temporizadores familiares</h3>
+          <p data-i18n="m4p">Añade hasta 5 personas, como niños o tu pareja. Cada una tiene su propio temporizador y avisos.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#EEF0FF"><svg viewBox="0 0 24 24" fill="none" stroke="#5B5FD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="M8 14h3"/></svg></div>
+          <h3 data-i18n="m5t">Historial</h3>
+          <p data-i18n="m5p">Mira cuándo te pusiste protector y cómo fue el día.</p>
+        </li>
+        <li>
+          <div class="ic" style="background:#E6F9FD"><svg viewBox="0 0 24 24" fill="none" stroke="#1BA6D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M12 9.5v4"/><circle cx="12" cy="16.5" r=".6" fill="#1BA6D1"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 0"/></svg></div>
+          <h3 data-i18n="m6t">Registros en tu teléfono</h3>
+          <p data-i18n="m6p">Tus registros de protector y tu tipo de piel se guardan en este teléfono.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:24px">
+    <div class="wrap faq">
+      <h2 data-i18n="faqTitle">Preguntas</h2>
+      <details><summary data-i18n="qAds">¿Parasole tiene anuncios?</summary><p data-i18n="aAds">Sí. Un pequeño banner aparece abajo en las pestañas de UV e historial. El temporizador de inicio no tiene. Una compra única de Quitar anuncios en Ajustes los elimina, y puedes restaurarla en un teléfono nuevo.</p></details>
+      <details><summary data-i18n="q2">¿Por qué pide mi ubicación?</summary><p data-i18n="a2">Para leer el UV, el amanecer y el atardecer donde estás. Sin ella, el temporizador usa valores fijos seguros.</p></details>
+      <details><summary data-i18n="q3">¿Cómo elige la hora?</summary><p data-i18n="a3">El protector se vuelve a aplicar cada dos horas, y antes tras nadar o sudar. Parasole parte de ahí y acorta el tiempo cuando el UV es fuerte.</p></details>
+      <details><summary data-i18n="q4">¿Qué idiomas?</summary><p data-i18n="a4">Español, inglés, coreano y japonés. Sigue el idioma de tu teléfono.</p></details>
+      <details><summary data-i18n="q5">¿Es consejo médico?</summary><p data-i18n="a5">No. Sigue las pautas públicas de la OMS. Consulta a un médico sobre tu piel.</p></details>
+      <details><summary data-i18n="q6">¿Funciona en Android?</summary><p data-i18n="a6">Sí. Parasole está hecho para iPhone y Android, con widget de inicio en los dos.</p></details>
+    </div>
+  </section>
+
+  <section class="cta" id="get">
+    <div class="wrap">
+      <img class="ring" src="../assets/icon.svg" alt="" width="72" height="72">
+      <h2 data-i18n="ctaTitle">Deja que el cielo lleve la cuenta.</h2>
+      <p class="sub" style="margin:0 auto" data-i18n="soon">Muy pronto en iPhone y Android.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Parasole</span>
+    <span class="links"><a href="../updates.html" data-i18n="updatesLink">Novedades</a><a href="../privacy.html#es" data-i18n="privacyLink">Política de privacidad</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Each language has its own page (built by build.mjs): / en, /ko/, /ja/, /es/.
+  var langs=["en","ko","ja","es"],root=document.documentElement.getAttribute("data-root")||"./";
+  var page=document.documentElement.lang||"en";
+  function url(l){return root+(l==="en"?"":l+"/")}
+  function go(l){if(l!==page)location.replace(url(l)+location.hash)}
+  var q=new URLSearchParams(location.search).get("lang");
+  if(q&&langs.indexOf(q)>=0){try{localStorage.setItem("sr_lang",q)}catch(e){}go(q)}
+  else if(page==="en"){
+    // First visit to the English page: follow the phone's language once.
+    var saved=null;try{saved=localStorage.getItem("sr_lang")}catch(e){}
+    if(saved&&langs.indexOf(saved)>=0)go(saved);
+    else{var nav=(navigator.languages||[navigator.language||"en"]);
+      for(var i=0;i<nav.length;i++){var c=(nav[i]||"").slice(0,2).toLowerCase();if(langs.indexOf(c)>=0){go(c);break}}}
+  }
+  var sel=document.getElementById("lang");sel.value=page;
+  sel.addEventListener("change",function(){try{localStorage.setItem("sr_lang",sel.value)}catch(e){}go(sel.value)});
+
+  // Sky for the visitor's local time: the same stops as the app (skyFor in lib/ui/theme.dart).
+  var stops=[[-18,["#070B1E","#111735","#1A2147"]],[-8,["#141A45","#3A3F7A","#7A5C8E"]],[-2,["#2D3A7C","#9C6B9E","#F08A5D"]],[4,["#4E6FC4","#F2A07B","#FFC98B"]],[14,["#3E8EE8","#8CC4F5","#FFE2B8"]],[40,["#2C7FE6","#6DB8F7","#D9EEFF"]]];
+  function hex(h){return[parseInt(h.substr(1,2),16),parseInt(h.substr(3,2),16),parseInt(h.substr(5,2),16)]}
+  function mix(a,b,t){a=hex(a);b=hex(b);return"rgb("+a.map(function(v,i){return Math.round(v+(b[i]-v)*t)}).join(",")+")"}
+  function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+  function sky(el){
+    if(el<=stops[0][0])return stops[0][1];
+    for(var i=1;i<stops.length;i++){if(el<=stops[i][0]){var a=stops[i-1],b=stops[i],t=ease((el-a[0])/(b[0]-a[0]));return[0,1,2].map(function(k){return mix(a[1][k],b[1][k],t)})}}
+    return stops[stops.length-1][1];
+  }
+  function paint(){
+    var d=new Date(),h=d.getHours()+d.getMinutes()/60,hq=parseFloat(new URLSearchParams(location.search).get("hour"));if(hq>=0&&hq<24)h=hq;
+    var el=58*Math.sin(Math.PI*(h-6.5)/12.5)-4; // same as pseudoElevation in the app
+    var c=sky(el),r=document.documentElement.style,hero=document.querySelector(".hero");
+    r.setProperty("--sky0",c[0]);r.setProperty("--sky1",c[1]);r.setProperty("--sky2",c[2]);
+    var day=Math.min(1,Math.max(0,(h-6)/13));
+    hero.style.setProperty("--sx",(12+day*76)+"%");
+    hero.style.setProperty("--sy",(-60-Math.max(0,el)*3.2)+"px");
+    hero.classList.toggle("night",el<-4);
+    document.querySelector('meta[name="theme-color"]').setAttribute("content",c[0]);
+  }
+  paint();setInterval(paint,60000);
+})();
+</script>
+</body>
+</html>
